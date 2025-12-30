@@ -1,0 +1,13 @@
+name: Churn_Capstone_App
+title: Churn_Capstone_App
+username: boazkapitanker
+account: boazkapitanker
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 16282444
+bundleId: 11365821
+url: https://boazkapitanker.shinyapps.io/Churn_Capstone_App/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
+ignoredFiles: .RData|data/Bank2_cleaned.csv|data/Customer-Churn-Records.csv
